@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>"Question Generator"</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head >
+<body>
+<div class ="container">
+   <h1>QUESTION GENERATOR</h1>
+   <br>
+   <br>
+
+    <form action="/generate" method="post">
+        <div>
+            <label for="subject">Subjects</label>
+            <br>
+            <input type="text" id="subject" name="subject" placeholder="e.g Mathematics" required>
+            <br>
+        </div>
+        <div>
+             <label for="Topic">Topic</label>
+             <br>
+             <input type="text" id="Topic" name="Topic" placeholder="e.g Algebra" required>
+             <br>
+        </div>
+        <div>
+            <label for="num_questions">Number Of Questions</label>
+            <br>
+            <input type="number" id="num_questions" name="num_questions" min="1" max="20" value="5" required>
+            <br>
+        </div>
+            <button type="submit">Generate Questions</button>
+
+    </form>
+
+
+    <!--RESULTS-->
+    <p class="footer">built by </p>
+    <p class="footer">FIFONSI MARIA</p>
+</div>
+</body>
+</html>
